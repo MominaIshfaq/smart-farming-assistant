@@ -1,0 +1,8 @@
+data/
+data_demo/
+__pycache__/
+*.pyc
+.venv/
+saved_models_demo/
+experiments_demo/
+*.zip

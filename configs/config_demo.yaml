@@ -1,0 +1,51 @@
+seed: 42
+split:
+  train: 0.7
+  val: 0.15
+  test: 0.15
+device: cpu
+pretrained: false
+use_class_weights: false
+paths:
+  preprocessors: saved_models_demo/preprocessors
+  baselines: saved_models_demo/baselines
+  manifest: saved_models_demo/weights_manifest.json
+  experiments: experiments_demo
+image:
+  data_dir: data_demo/plantvillage
+  image_size: 96
+  batch_size: 16
+  epochs: 2
+  patience: 2
+  lr: 0.0003
+  weight_decay: 0.0001
+  num_workers: 0
+  amp: false
+  models:
+  - resnet50
+  - mobilenet_v2
+  - densenet121
+  - efficientnet_b0
+tabular:
+  csv: data_demo/crop/crop.csv
+  features:
+  - N
+  - P
+  - K
+  - temperature
+  - humidity
+  - ph
+  - rainfall
+  label: label
+  batch_size: 64
+  epochs: 5
+  patience: 3
+  lr: 0.001
+  weight_decay: 0.0001
+  num_workers: 0
+  amp: false
+  models:
+  - mlp
+  - residual_mlp
+  - cnn1d
+  - ft_transformer

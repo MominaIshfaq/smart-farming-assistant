@@ -1,0 +1,105 @@
+{
+  "Pepper__bell___Bacterial_spot": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 149.0
+  },
+  "Pepper__bell___healthy": {
+    "precision": 0.9955156950672646,
+    "recall": 1.0,
+    "f1-score": 0.9977528089887641,
+    "support": 222.0
+  },
+  "Potato___Early_blight": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 150.0
+  },
+  "Potato___Late_blight": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 150.0
+  },
+  "Potato___healthy": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 23.0
+  },
+  "Tomato_Bacterial_spot": {
+    "precision": 1.0,
+    "recall": 0.9780564263322884,
+    "f1-score": 0.9889064976228209,
+    "support": 319.0
+  },
+  "Tomato_Early_blight": {
+    "precision": 0.98,
+    "recall": 0.98,
+    "f1-score": 0.98,
+    "support": 150.0
+  },
+  "Tomato_Late_blight": {
+    "precision": 0.9930313588850174,
+    "recall": 0.9965034965034965,
+    "f1-score": 0.9947643979057592,
+    "support": 286.0
+  },
+  "Tomato_Leaf_Mold": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 143.0
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "precision": 0.9925373134328358,
+    "recall": 1.0,
+    "f1-score": 0.9962546816479401,
+    "support": 266.0
+  },
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "precision": 0.9881889763779528,
+    "recall": 1.0,
+    "f1-score": 0.994059405940594,
+    "support": 251.0
+  },
+  "Tomato__Target_Spot": {
+    "precision": 1.0,
+    "recall": 0.981042654028436,
+    "f1-score": 0.9904306220095693,
+    "support": 211.0
+  },
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+    "precision": 0.9897119341563786,
+    "recall": 1.0,
+    "f1-score": 0.9948293691830403,
+    "support": 481.0
+  },
+  "Tomato__Tomato_mosaic_virus": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 56.0
+  },
+  "Tomato_healthy": {
+    "precision": 1.0,
+    "recall": 0.99581589958159,
+    "f1-score": 0.9979035639412998,
+    "support": 239.0
+  },
+  "accuracy": 0.9948320413436692,
+  "macro avg": {
+    "precision": 0.9959323518612967,
+    "recall": 0.9954278984297207,
+    "f1-score": 0.9956600898159859,
+    "support": 3096.0
+  },
+  "weighted avg": {
+    "precision": 0.9948686213563522,
+    "recall": 0.9948320413436692,
+    "f1-score": 0.9948224515344659,
+    "support": 3096.0
+  }
+}
